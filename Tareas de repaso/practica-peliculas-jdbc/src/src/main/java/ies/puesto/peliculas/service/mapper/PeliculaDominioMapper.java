@@ -1,4 +1,4 @@
-package ies.puesto.peliculas.model.mapper;
+package ies.puesto.peliculas.service.mapper;
 
 public class PeliculaDominioMapper {
 }

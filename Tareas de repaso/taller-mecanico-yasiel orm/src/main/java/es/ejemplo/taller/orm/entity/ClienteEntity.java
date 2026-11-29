@@ -2,6 +2,9 @@ package es.ejemplo.taller.orm.entity;
 
 import jakarta.persistence.*;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Entity
 @Table(name = "clientes")
 public class ClienteEntity {
@@ -19,6 +22,9 @@ public class ClienteEntity {
     @Column(name = "telefono")
     private String telefono;
 
+    @OneToMany(mappedBy = "cliente", fetch = FetchType.LAZY)
+    private List<VehiculoEntity> vehiculos = new ArrayList<>();
+
     protected ClienteEntity() {} // Necesario para JPA
 
     public ClienteEntity(Integer idCliente, String nombre,
@@ -29,9 +35,7 @@ public class ClienteEntity {
         this.telefono = telefono;
     }
 
-    public Integer getIdCliente() {
-        return idCliente;
-    }
+    public Integer getIdCliente() { return idCliente; }
 
     public void setIdCliente(Integer idCliente) {
         this.idCliente = idCliente;
@@ -60,4 +64,9 @@ public class ClienteEntity {
     public void setEmail(String email) {
         this.email = email;
     }
+
+    public List<VehiculoEntity> getVehiculos() {
+        return vehiculos;
+    }
+
 }

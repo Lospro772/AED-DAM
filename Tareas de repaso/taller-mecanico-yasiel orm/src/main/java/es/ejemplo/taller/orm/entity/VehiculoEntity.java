@@ -27,7 +27,15 @@ public class VehiculoEntity { // Eliminada la clase contenedora
     private ClienteEntity cliente;
 
     // Constructor público o protegido para JPA
-    public VehiculoEntity() {
+
+
+    public VehiculoEntity(String matricula, String marca, String modelo, Integer anio, Integer idCliente) {
+        this.matricula = matricula;
+        this.marca = marca;
+        this.modelo = modelo;
+        this.anio = anio;
+        this.idCliente = idCliente;
+        this.cliente = cliente;
     }
 
     // Getters y Setters
@@ -63,10 +71,6 @@ public class VehiculoEntity { // Eliminada la clase contenedora
         this.anio = anio;
     }
 
-    public Integer getIdCliente() {
-        return idCliente;
-    }
-
     public void setIdCliente(Integer idCliente) {
         this.idCliente = idCliente;
     }
@@ -77,5 +81,9 @@ public class VehiculoEntity { // Eliminada la clase contenedora
 
     public void setCliente(ClienteEntity cliente) {
         this.cliente = cliente;
+    }
+
+    public Integer getIdCliente() {
+        return idCliente;
     }
 }

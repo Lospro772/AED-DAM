@@ -12,6 +12,14 @@ public final class ActorMapper {
         return new Actor(fila.getIdActor(), fila.getNombreFila());
     }
 
+    public static DatosActor toDomain(ActorEdicionRequest peticion) {
+        return new DatosActor(peticion.nombre().trim());
+    }
+
+    public static DatosActor toDomain(ActorRequest peticion) {
+        return new DatosActor(peticion.nombre().trim());
+    }
+
     public static ActorResponse toApi(Actor modelo) {
         return new ActorResponse(modelo.identificador(), modelo.nombre());
     }

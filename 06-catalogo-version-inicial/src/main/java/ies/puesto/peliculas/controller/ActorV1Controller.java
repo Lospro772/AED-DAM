@@ -16,10 +16,10 @@ import org.springframework.web.bind.annotation.*;
 @Tag(name = "Actores")
 @RestController
 @RequestMapping("/api/v1/actores")
-public class ActorController {
+public class ActorV1Controller {
     private final ActorService servicio;
 
-    public ActorController(ActorService servicio) {
+    public ActorV1Controller(ActorService servicio) {
         this.servicio = servicio;
     }
 

@@ -1,4 +1,4 @@
-package ies.puesto.peliculas.model.modelo;
+package ies.puesto.peliculas.service.modelo;
 
 public class DatosEdicionPelicula {
 }
