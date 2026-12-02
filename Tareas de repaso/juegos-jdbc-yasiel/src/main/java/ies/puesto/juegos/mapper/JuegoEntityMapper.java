@@ -5,10 +5,18 @@ import ies.puesto.juegos.repository.entity.JuegoEntity;
 
 
 
-final class JuegoEntityMapper {
+public final class JuegoEntityMapper {
     private JuegoEntityMapper() {}
     
-    Juego toDomain(JuegoEntity entity) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+    public static Juego toDomain(JuegoEntity entity) {
+        return new Juego(
+                entity.getIdFila(),
+                entity.getNombreFila(),
+                entity.getCategoriaFila(),
+                entity.getPrecioFila(),
+                entity.getMinJugadoresFila(),
+                entity.getMaxJugadoresFila(),
+                entity.getDuracionFila()
+        );
     }
 }
