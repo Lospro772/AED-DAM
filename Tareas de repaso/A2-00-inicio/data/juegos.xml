@@ -1,0 +1,23 @@
+<juegos>
+  <juego>
+    <id>1</id>
+    <titulo>Rally Nebulosa</titulo>
+    <genero>Carreras</genero>
+    <precio>14.99</precio>
+    <desarrolladora>Estudio Píxel</desarrolladora>
+  </juego>
+  <juego>
+    <id>2</id>
+    <titulo>Castillo de Bits</titulo>
+    <genero>Aventura</genero>
+    <precio>9.99</precio>
+    <desarrolladora>Lumen Games</desarrolladora>
+  </juego>
+  <juego>
+    <id>3</id>
+    <titulo>Órbita Cero</titulo>
+    <genero>Estrategia</genero>
+    <precio>19.99</precio>
+    <desarrolladora>Estudio Píxel</desarrolladora>
+  </juego>
+</juegos>

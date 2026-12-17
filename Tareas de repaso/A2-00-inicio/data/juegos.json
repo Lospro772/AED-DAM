@@ -1,0 +1,19 @@
+[ {
+  "id" : 1,
+  "titulo" : "Rally Nebulosa",
+  "genero" : "Carreras",
+  "precio" : 14.99,
+  "desarrolladora" : "Estudio Píxel"
+}, {
+  "id" : 2,
+  "titulo" : "Castillo de Bits",
+  "genero" : "Aventura",
+  "precio" : 9.99,
+  "desarrolladora" : "Lumen Games"
+}, {
+  "id" : 3,
+  "titulo" : "Órbita Cero",
+  "genero" : "Estrategia",
+  "precio" : 19.99,
+  "desarrolladora" : "Estudio Píxel"
+} ]
